@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    header{
+        background-color:rgba(5, 3, 5, 0.93);
+        color: white;
+        display: flex;
+    }
+    header>h1{
+        margin: 30px;
+    }
+    nav>a{
+        margin: 10px;
+        color: white;
+        text-decoration: none;       
+    }
+    nav{
+        margin-left: auto;
+        align-content: center;
+    }
+    .logo{
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 1px solid black;
+    }
+    .avatar{
+        display: flex;
+        background-color: rgba(162, 159, 160, 1);
+    }
+    img{
+        margin: 30px;
+        align-content: center;
+    }
+    .avatar>p{
+        align-content: center;
+    }
+    .project, b, div{
+        margin: 10px;
+    }
+    .project>b{
+        font-size: 20px;
+        margin: 20px;
+    }
+    .list{
+        display: flex;
+    }
+    .list>div{
+        width: 300px;
+        height: 50px;
+        background-color: black;
+        color: white;
+        text-align: center;
+        align-content: center;
+        border-radius: 5px;
+        justify-content: space-between;
+    }
+    .list>div>a{
+        color: white;
+        text-decoration: none;
+    }
+    footer{
+        text-align: center;
+        background-color:rgba(162, 159, 160) ;
+        
+    }
+    footer>p{
+        font-size: 20px;
+        padding: 30px;
+    }
+    footer>p>a{
+        color: black;
+        text-decoration: none;
+    }
+</style>
+<body>
+    <header>
+        <h1>Portfolio của Minh</h1>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Project</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <section class="avatar">
+        <img class="logo" src="https://tse4.mm.bing.net/th/id/OIP.zf2n1dyD6wwSctdMNARBOgHaEo?pid=Api&P=0&h=180" alt="">
+        <p><b>Xin chào!! Tôi là Minh, một nhà phát triển web sáng tạo.</b></p>
+    </section>
+    <section class="project">
+        <b>Dự án của tôi</b>
+        <div class="list">
+            <div><a href="">Dự án 1</a></div>
+            <div><a href="">Dự án 2</a></div>
+            <div><a href="">Dự án 3</a></div>
+            <div><a href="">Dự án 4</a></div>
+        </div>
+    </section>
+    <footer>
+        <p>Kết nối với tôi trên <a href=""><b>linkedln</b></a> | <a href=""><b>GitHub</b></a></p>
+    </footer>
+</body>
+</html>

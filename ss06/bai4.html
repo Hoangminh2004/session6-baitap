@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    header{
+        background-color: lightgreen;
+        padding: 30px;
+        text-align: center;
+    }
+    header>h1{
+        font-size: 50px;
+        margin: 10px;
+        color: white;
+    }
+    header>nav>a{
+        color: blue;
+        text-decoration: none;
+        margin: 10px;
+    }
+    section{
+        height: 400px;
+        display: flex;
+        margin: 20px;
+    }
+    .main1{
+        width: 300px;
+        height: 100%;
+        background-color: rgba(192, 191, 191, 0.37);
+        padding: 10px;
+        border: 1px solid gray;
+    }
+    img{
+        width: 200px;
+        height: 100px;
+        border: 1px solid black;
+        border-radius: 5px;
+    }
+    .first>div{
+        margin: 10px;
+    }
+    .second>div{
+        margin: 10px;
+    }
+    .main2{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+        justify-content: space-around;
+    }
+    hr{
+        margin-left: 10px;
+        margin-bottom: 0;
+    }
+    .main1>div>b{
+        font-size: 20px;
+    }
+    .main1>div>ul{
+        margin: 10px;
+        margin-left: 30px;
+    }
+    footer{
+        background-color: rgba(0, 0, 0, 0.81);
+        text-align: center
+    }
+    footer>p{
+        color: white;
+        font-size: 20px;
+        padding: 30px;
+    }
+    footer>p>a{
+        color: white;
+        text-decoration: none;
+    }
+</style>
+<body>
+    <header>
+        <h1>My Blog</h1>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Categories</a>
+            <a href="">About</a>
+        </nav>
+    </header>
+    <section>
+        <div class="main1">
+            <div>
+                <b>Chuyên mục</b>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="">CSS</a></li>
+                    <li><a href="">JavaScript</a></li>
+                    <li><a href="">HTML</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="main2">
+            <div class="first">
+                <div>
+                    <b>Bài viết 1</b>
+                </div>
+                <div>
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.zEV4h5gu6KavA96VBARGCgHaDL?pid=Api&P=0&h=180" alt="">
+                </div>
+                <div>
+                    <p>Đây là nội dung tóm tắt của bài viết 1.</p>
+                </div>
+                <hr/>
+            </div>
+            <div class="second">
+                <div>
+                    <b>Bài viết 2</b>
+                </div>
+                <div>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.hCbP9RVnaD_tftmQjAPJGAHaEG?pid=Api&P=0&h=180" alt="">
+                </div>
+                <div>
+                    <p>Đây là nội dung tóm tắt của bài viết 2.</p>
+                </div>
+                <hr/>
+            </div>
+            
+        </div>
+    </section>
+    <footer>
+        <p>Liên hệ: <a href="Email@xample.com">Email@xample.com</a></p>
+    </footer>
+</body>
+</html>

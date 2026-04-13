@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    header{
+        display: flex;
+        background-color: lightgreen;
+        padding: 30px;
+        justify-content: space-between;
+    }
+    .logo{
+        width: 80px;
+        height: 80px;
+        border: 1px solid black;
+        border-radius: 50%;
+    }
+    nav{
+        display: flex;
+    }
+    header>nav>a{
+        display: flex;
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+        align-items: center;
+    }
+    .main1{
+        width: 100%;
+        height: 400px;
+        background-color: rgba(0, 0, 0, 0.07);
+        text-align: center;
+        position: relative;
+        align-content: center;
+    }
+    .main1>div{
+        margin: 10px;
+    }
+    button{
+        width: 100px;
+        height: 30px;
+        background-color: lightgreen;
+        border-radius: 5px;
+    }
+    .main2{
+        display: flex;
+        padding: 10px;
+        width: 100%;
+        justify-content: space-around;
+    }
+    .main2>div{
+        display: flex;
+        width: 30%;
+        height: 50px;
+        background-color:lightgray ;
+        margin: 10px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+    }
+    .main2>div>a{
+        color: black;
+        text-decoration: none;
+        font-size: 15px;
+    }
+    footer{
+        background-color:gray ;
+        padding: 30px;
+        text-align: center;
+    }
+    footer>p,a{
+        color: white;
+        text-decoration: none;
+    }
+</style>
+<body>
+    <header>
+        <img class="logo" src="https://tse1.mm.bing.net/th/id/OIP.TP90O5IlYW3CMzpj1BUONQHaJP?pid=Api&P=0&h=180" alt=""/>
+        <nav>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Sevices</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="main1">
+            <div>
+                <b style="font-size: 50px;">Welcome to My Website</b>
+            </div>
+            <div>
+                <p>We provide the best solutions for your business.</p>
+            </div>
+            <div>
+                <button>Get Started</button>
+            </div>
+        </section>
+        <section class="main2">
+            <div class="feature1">
+                <a href="">Feature 1</a>
+            </div>
+            <div class="feature2">
+                <a href="">Feature 2</a>
+            </div>
+            <div class="feature3">
+                <a href="">Feature 3</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Contact us: <a href="Email@example.com">Email@example.com</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        width: fit-content;
+        height: fit-content;
+        border: 1px solid black;
+        position: fixed;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+    }
+    .title{
+        font-size: 30px;
+        margin: 30px;
+        text-align: center;
+        position: relative;
+        align-content: center;
+    }
+    input{
+        outline: none;
+        width: 300px;
+        height: 30px;
+        margin: 5px;
+    }
+    label{
+        margin: 5px;
+    }
+    form>div{
+        margin: 30px;
+    }
+    .submit{
+        background-color: blue;
+    }
+</style>
+<body>
+    <div class="title">
+        <b>Đăng ký</b>
+    </div>
+    <form action="">
+        <div>
+            <label for="name"><b>Tên:</b></label><br/>
+            <input type="text" name="name" id="name">
+        </div>
+        <div>
+            <label for="email"><b>Email:</b></label><br/>
+            <input type="email" name="email" id="email">
+        </div>
+        <div>
+            <label for="password"><b>Mật khẩu:</b></label><br/>
+            <input type="password" name="password" id="password">
+        </div>
+        <div>
+            <input class="submit" type="submit" name="submit" id="submit" value="Đăng ký">
+        </div>
+    </form>
+</body>
+</html>
